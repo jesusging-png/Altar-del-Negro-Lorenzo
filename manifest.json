@@ -1,0 +1,25 @@
+{
+  "name": "Centro Espiritual - Gestión Clínica",
+  "short_name": "Altar N. Lorenzo",
+  "description": "Sistema Offline de Consultas Médicas, Sesiones Espirituales, Códigos y Remedios Naturales. Desarrollado por Jesus Ging.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
